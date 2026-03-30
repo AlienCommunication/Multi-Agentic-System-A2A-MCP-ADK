@@ -1,0 +1,26 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Communications specialist that drafts executive, internal, and external incident updates with approval awareness.",
+  "name": "stakeholder_comms",
+  "skills": [
+    {
+      "id": "incident_communications",
+      "name": "Incident Communications",
+      "description": "Draft and publish stakeholder updates with legal and executive control points.",
+      "tags": [
+        "communications",
+        "executive",
+        "customer",
+        "legal"
+      ]
+    }
+  ],
+  "url": "http://localhost:8000/a2a/stakeholder_comms",
+  "version": "1.0.0"
+}

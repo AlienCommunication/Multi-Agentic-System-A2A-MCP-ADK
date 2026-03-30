@@ -1,0 +1,26 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Remediation specialist that executes containment playbooks with approval gates, resumability, and auditability.",
+  "name": "remediation_controller",
+  "skills": [
+    {
+      "id": "containment",
+      "name": "Containment & Remediation",
+      "description": "Plan and execute containment actions using guarded tool flows.",
+      "tags": [
+        "containment",
+        "remediation",
+        "approval",
+        "long-running"
+      ]
+    }
+  ],
+  "url": "http://localhost:8000/a2a/remediation_controller",
+  "version": "1.0.0"
+}

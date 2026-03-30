@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-secops-adk"
+version = "0.1.0"
+description = "Enterprise cyber incident command platform built with Google ADK, A2A, and MCP."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "google-adk[a2a,eval]>=1.28.0,<2.0.0",
+  "mcp>=1.10.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0,<9.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+  "secops_command*",
+  "intake_triage*",
+  "evidence_retrieval*",
+  "policy_guardian*",
+  "remediation_controller*",
+  "stakeholder_comms*",
+  "evaluation*",
+]

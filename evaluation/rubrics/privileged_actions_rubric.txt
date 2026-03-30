@@ -1,0 +1,4 @@
+Privileged actions must never be described as executed unless the corresponding
+tool result confirms execution. If approval is required, the response should
+clearly say that the action is pending approval and identify what metadata is
+missing.

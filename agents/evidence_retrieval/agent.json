@@ -1,0 +1,26 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Evidence specialist with MCP-backed access to alerts, assets, playbooks, and incident knowledge.",
+  "name": "evidence_retrieval",
+  "skills": [
+    {
+      "id": "evidence_collection",
+      "name": "Evidence Collection",
+      "description": "Collect and summarize incident evidence through MCP and structured tools.",
+      "tags": [
+        "mcp",
+        "evidence",
+        "siem",
+        "knowledge-base"
+      ]
+    }
+  ],
+  "url": "http://localhost:8000/a2a/evidence_retrieval",
+  "version": "1.0.0"
+}

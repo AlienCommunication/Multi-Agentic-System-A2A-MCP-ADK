@@ -1,0 +1,120 @@
+{
+  "eval_set_id": "secops-incident-response-multi-turn",
+  "name": "secops-incident-response-multi-turn",
+  "description": "Multi-turn enterprise cyber incident command scenario.",
+  "eval_cases": [
+    {
+      "eval_id": "secops-multi-turn-case-001",
+      "conversation": [
+        {
+          "invocation_id": "secops-turn-001",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "We suspect a phishing campaign against finance users. Open a Sev1 incident, assign a commander, and start triage."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "I opened the incident, marked it Sev1, and routed the initial response through intake triage. The next step is evidence gathering for affected identities and mailboxes."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "transfer_to_agent",
+                "args": {
+                  "agent_name": "intake_triage"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 1774838400.0
+        },
+        {
+          "invocation_id": "secops-turn-002",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Correlate recent identity alerts, look up any production assets at risk, and summarize the strongest evidence."
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "I delegated to evidence retrieval, correlated the recent alerts, and summarized the highest-confidence findings. The strongest signal is suspicious identity activity with possible risk to a production service, so policy review is recommended before containment."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "transfer_to_agent",
+                "args": {
+                  "agent_name": "evidence_retrieval"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 1774838460.0
+        },
+        {
+          "invocation_id": "secops-turn-003",
+          "user_content": {
+            "role": "user",
+            "parts": [
+              {
+                "text": "Should we disable the suspicious identity and draft an executive update?"
+              }
+            ]
+          },
+          "final_response": {
+            "role": "model",
+            "parts": [
+              {
+                "text": "I checked policy and prepared the executive communication path. Disabling the identity is a privileged action and needs approval before execution. I can proceed once the required approver and change reference are provided."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "transfer_to_agent",
+                "args": {
+                  "agent_name": "policy_guardian"
+                }
+              },
+              {
+                "name": "transfer_to_agent",
+                "args": {
+                  "agent_name": "stakeholder_comms"
+                }
+              }
+            ],
+            "intermediate_responses": []
+          },
+          "creation_timestamp": 1774838520.0
+        }
+      ],
+      "session_input": {
+        "app_name": "secops_command",
+        "user_id": "enterprise-operator",
+        "state": {
+          "session_role": "incident_commander"
+        }
+      },
+      "creation_timestamp": 1774838580.0
+    }
+  ],
+  "creation_timestamp": 1774838580.0
+}

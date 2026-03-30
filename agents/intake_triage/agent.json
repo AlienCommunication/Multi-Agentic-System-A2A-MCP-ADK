@@ -1,0 +1,25 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Security intake specialist that opens cases, classifies severity, and routes the initial response.",
+  "name": "intake_triage",
+  "skills": [
+    {
+      "id": "triage",
+      "name": "Incident Triage",
+      "description": "Open incidents, assign severity, and determine the right response route.",
+      "tags": [
+        "secops",
+        "triage",
+        "classification"
+      ]
+    }
+  ],
+  "url": "http://localhost:8000/a2a/intake_triage",
+  "version": "1.0.0"
+}

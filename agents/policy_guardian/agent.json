@@ -1,0 +1,26 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Policy specialist that evaluates risk, approvals, and separation of duties for incident actions.",
+  "name": "policy_guardian",
+  "skills": [
+    {
+      "id": "policy_enforcement",
+      "name": "Policy Enforcement",
+      "description": "Evaluate policy risk, approval matrices, and operational controls.",
+      "tags": [
+        "governance",
+        "approval",
+        "risk",
+        "compliance"
+      ]
+    }
+  ],
+  "url": "http://localhost:8000/a2a/policy_guardian",
+  "version": "1.0.0"
+}

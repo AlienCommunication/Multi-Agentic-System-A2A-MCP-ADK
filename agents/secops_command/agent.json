@@ -1,0 +1,26 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "Enterprise incident commander that coordinates triage, evidence, policy, remediation, and communications specialists over A2A.",
+  "name": "secops_command",
+  "skills": [
+    {
+      "id": "incident_coordination",
+      "name": "Incident Coordination",
+      "description": "Coordinate a multi-agent cyber incident response across specialist teams.",
+      "tags": [
+        "secops",
+        "incident-response",
+        "orchestration",
+        "a2a"
+      ]
+    }
+  ],
+  "url": "http://localhost:8000/a2a/secops_command",
+  "version": "1.0.0"
+}

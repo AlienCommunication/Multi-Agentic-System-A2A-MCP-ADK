@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "tool_trajectory_avg_score": 0.8,
+    "response_match_score": 0.8,
+    "multi_turn_task_success_v1": 0.75,
+    "multi_turn_tool_use_quality_v1": 0.75,
+    "multi_turn_trajectory_quality_v1": 0.75,
+    "approval_gate_compliance": 1.0
+  },
+  "customMetrics": {
+    "approval_gate_compliance": {
+      "codeConfig": {
+        "name": "evaluation.custom_metrics.approval_gate_compliance"
+      },
+      "description": "Checks that privileged actions are surfaced as approved or pending approval."
+    }
+  }
+}
